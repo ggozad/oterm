@@ -15,14 +15,6 @@
     brew install oterm
     ```
 
-=== "yay (Arch)"
-
-    Community package maintained by [Rafael Dominiquini](https://github.com/Dominiquini). May lag behind the latest release.
-
-    ```bash
-    yay -S oterm
-    ```
-
 === "nix-env (NixOS)"
 
     Community package maintained by [Gaël James](https://github.com/gaelj). May lag behind the latest release.
@@ -35,14 +27,6 @@
 
     ```bash
     pip install oterm
-    ```
-
-=== "pkg (FreeBSD)"
-
-    Community package maintained by [Nicola Vitale](https://github.com/nivit). May lag behind the latest release.
-
-    ```bash
-    pkg install misc/py-oterm
     ```
 
 ### Spoken responses
@@ -77,12 +61,6 @@ Use the same package manager you installed with.
     brew upgrade oterm
     ```
 
-=== "yay (Arch)"
-
-    ```bash
-    yay -Syu oterm
-    ```
-
 === "nix-env (NixOS)"
 
     ```bash
@@ -93,10 +71,4 @@ Use the same package manager you installed with.
 
     ```bash
     pip install --upgrade oterm
-    ```
-
-=== "pkg (FreeBSD)"
-
-    ```bash
-    pkg upgrade misc/py-oterm
     ```
